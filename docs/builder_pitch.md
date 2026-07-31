@@ -24,7 +24,7 @@
 | **會自我否決(差異化)** | 系統把自己最漂亮的 hub 命中,用自己的安全否決清單擋掉(top-50 hub 48% 被否決 vs 尾端 2%) | `GET /api/self_falsification` |
 | **帶行動的輸出** | 每卡一句確定性可測試假說 + 建議驗證 | `GET /api/hypothesis/{gene}` |
 | **可攜交付** | 單檔自含 HTML 報告,給不用 portal 的合作者 | `GET /api/reports/{ds}/{gene}` |
-| **API-first / 可整合** | 23 個 REST router,OpenAPI `/docs`,零降級載入 | `api/app.py` |
+| **API-first / 可整合** | 28 個 REST router,OpenAPI `/docs`,零降級載入 | `api/app.py` |
 
 **判讀**:Researcher 軌道只給「一個發現」計分;上面這 8 列在那裡幾乎全是 0 分。在 Builder 軌道,它們全部計分,而且「會自我否決的決策系統」是全場沒有第二個的差異點。
 

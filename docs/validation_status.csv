@@ -1,5 +1,5 @@
 level_or_check,status,metric,value,expected,match,source_file
-L1_reproducibility,met,golden_file + known_answer regression pinning,"33,983-row known-answer pin; 34 test files",documented (not recomputed here),N/A,tests/; docs/technical_methods.md §4; docs/REPRODUCIBILITY.md
+L1_reproducibility,met,golden_file + known_answer regression pinning,"33,983-row known-answer pin; 59 test files",documented (not recomputed here),N/A,tests/; docs/technical_methods.md §4; docs/REPRODUCIBILITY.md
 L2_statistical_robustness,met,rank_stability_spearman_r,r=0.943 (naive top-50 vs strict top-50 overlap 13/50),documented (not recomputed here),N/A,docs/technical_methods.md §4; docs/de_and_baseline_spec.md §5
 L3_internal_directional_consistency,met,positive_control_top_decile_recovery,8/8 Stim8hr TCR/proximal positive controls in top decile,documented (not recomputed here),N/A,docs/mvp-research/level4_external_validation/LEVEL4_EXTERNAL_VALIDATION.md §1; docs/technical_methods.md §4
 L4_orthogonal_computational_validation,partial,3-track external cross-check (GWAS / STRING / GSE318876) — see L4_track_* rows below,5/5 sub-checks met,"corroborative, not confirmatory (bounded by association!=causation, phenotype mismatch, small n / literature bias)",N/A,docs/mvp-research/level4_external_validation/LEVEL4_EXTERNAL_VALIDATION.md

@@ -1,6 +1,6 @@
 # Portal 功能採納開發計畫 — 五大工具優缺點 → 落地到 CD4 Target Explorer
 
-**狀態:** 規劃文件(尚未實作) · **語言:** 繁體中文(技術識別碼、檔名、函式名維持英文) · **日期:** 2026-07-22
+**狀態:** 已實作(10/10 功能落地、附測試、28 router 零降級;見下方§實作狀態) · **語言:** 繁體中文(技術識別碼、檔名、函式名維持英文) · **日期:** 2026-07-22(狀態更新 2026-07-30)
 **來源指示:** `erichuang777777/2026-claude-science-hackthon` → `analysis/Portal_Feature_Adoption_CN.md`
 (五個 CD4/Perturb-seq 工具的優缺點清單 + 建議加到本 portal 的功能 A–M + 優先級路線圖)
 **對應分支:** `claude/portal-adoption-plan-e5lpfw`
@@ -9,7 +9,7 @@
 
 ## 實作狀態(2026-07-22 本分支已落地)
 
-本計畫的 **10 個功能全部已實作、附測試、守紀律**(descriptive≠decision、`unknown≠0`、離線快取、加法式、provenance)。全部 23 個 API router 載入零降級。
+本計畫的 **10 個功能全部已實作、附測試、守紀律**(descriptive≠decision、`unknown≠0`、離線快取、加法式、provenance)。全部 28 個 API router 載入零降級。
 
 | 功能 | 狀態 | 主要落點 | 測試 |
 |------|------|------|------|
